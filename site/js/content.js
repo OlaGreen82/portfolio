@@ -77,7 +77,7 @@ window.SITE_CONTENT = {
           summary: "A short e-learning module with micro-videos that shows employees how the travel policy protects them and the company.",
           details: {
             challenge: "The company wanted employee travel to follow company policy, through approved channels and within budget. In practice there were deviations in several categories: flights, hotels, car expenses and more. The goal was to show employees how the policy serves them, and to sharpen the booking rules.",
-            solution: "A short module with micro-videos woven throughout to spark interest and hold attention. It stresses that travelling by the company's rules protects both the company and the employees themselves: employees are insured and get round-the-clock service, and the company stays on budget. The module is divided into expense categories (flights, hotels, transport and more), each presenting its rules and details.",
+            solution: "A short module with B-rolls woven throughout to spark interest and hold attention. It stresses that travelling by the company's rules protects both the company and the employees themselves: employees are insured and get round-the-clock service, and the company stays on budget. The module is divided into expense categories (flights, hotels, transport and more), each presenting its rules and details.",
             role: "Working with the subject-matter experts, cracking the challenge, writing the script and planning the visual design.",
             result: "A short, focused module for employees at every level of the company. It shows employees how the travel policy serves them, and sharpens the booking rules in each expense category."
           },
