@@ -411,6 +411,18 @@ body.modal-open { overflow: hidden; }
 
 /* ---- About text --------------------------------------------------------- */
 .about-text p { color: var(--ink-muted); }
+/* *highlighted* words in the subtitle: bold as well as coloured */
+.lead .highlight { font-weight: 700; }
+/* "past / present / future" list: colour-highlighted labels with a soft jade dot */
+.about-text .about-more { font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+.about-timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; color: var(--ink-muted); }
+.about-timeline li { position: relative; padding-inline-start: 22px; }
+.about-timeline li::before {
+  content: ""; position: absolute; inset-inline-start: 0; top: 0.55em;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--seaglass), var(--steel));
+}
+.timeline-label { font-weight: 700; color: var(--teal); }
 
 /* ---- Contact ------------------------------------------------------------ */
 /* paper -> aqua -> sea-glass with a steel-blue glow, flowing into the footer */
