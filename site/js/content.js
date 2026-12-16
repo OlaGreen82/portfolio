@@ -107,12 +107,12 @@ window.SITE_CONTENT = {
         },
         {
           category: "3D", image: "img/projects/ribbon.jpg", video: "video/ribbon.mp4", title: "Ribbon - NPT-1250 | High Availability Multiservice Access Aggregation",
-          summary: "A 3D training library that walks installers through the installation of a complex product, step by step.",
+          summary: "A 3D training library that walks installers through the installation of a complex product, one step at a time.",
           details: {
-            challenge: "The product's installation instructions came in a text manual with only a few images. Installing the product takes precision at every step and connection, and the sheer amount of information in the manual, some of it irrelevant, made things hard for installers and raised the risk of mistakes.",
-            solution: "A 3D training library in two parts: a 3D model of the product that installers can rotate to examine its parts, and 3D installation videos that show what happens at each step. The product is complex, and it has to be installed step by step and with care, to save time, prevent frustration and reduce mistakes.",
-            role: "Working with the subject-matter experts, cracking the challenge, and planning the visual design together with the product installation instructions.",
-            result: "A training library that gives installers clear, easy-to-follow instructions for installing the product."
+            challenge: "The installation instructions were provided in a text manual with only a few images. Installing the product requires precise steps and connections, but the manual was overloaded with information, some of it irrelevant, which made the job harder for installers and increased the risk of errors.",
+            solution: "A 3D training library in two parts: an interactive 3D model of the product that installers can rotate to explore each component, and 3D installation videos that show exactly what happens at every step. The product is complex and needs to be installed carefully, one step at a time, and the library helps installers save time, avoid frustration and make fewer mistakes.",
+            role: "Working with the subject-matter experts, cracking the challenge, and designing the visuals for the installation instructions.",
+            result: "A training library that gives installers clear, easy-to-follow installation instructions."
           }
         }
       ]
