@@ -119,7 +119,7 @@ window.SITE_CONTENT = {
     },
     about: {
       paragraphs: [
-        "*How do I do it?* I start with the KPIs (and the people behind them), translate them into learning and training needs, and take it from there: analysis and design, all the way to building every kind of learning asset and solution.",
+        "*How do I do it?* I start with the KPIs (and the people behind them), translate them into learning and training needs, and take it from there: analysis and design, all the way to building learning assets and solutions.",
         "*Who have I worked with?* Organizations across a wide range of industries, including high-tech, finance, medical devices, retail and education.",
         "And every single time, I build a real partnership with my clients, the kind that carries on from one project to the next."
       ],
