@@ -255,7 +255,26 @@
   function renderAbout(T) {
     var box = document.querySelector(".js-about");
     box.textContent = "";
-    T.about.paragraphs.forEach(function (text) { box.appendChild(el("p", null, text)); });
+    // "*bold*" parts of a paragraph render as <strong>
+    T.about.paragraphs.forEach(function (text) {
+      var para = el("p");
+      text.split("*").forEach(function (part, i) {
+        if (part) para.appendChild(i % 2 ? el("strong", null, part) : document.createTextNode(part));
+      });
+      box.appendChild(para);
+    });
+    // optional "past / present / future" list with colour-highlighted labels
+    if (T.about.timeline) {
+      if (T.about.moreTitle) box.appendChild(el("p", "about-more", T.about.moreTitle));
+      var list = el("ul", "about-timeline");
+      T.about.timeline.forEach(function (item) {
+        var li = el("li");
+        li.appendChild(el("span", "timeline-label", item.label + ":"));
+        li.appendChild(document.createTextNode(" " + item.text));
+        list.appendChild(li);
+      });
+      box.appendChild(list);
+    }
   }
 
   function render(lang) {
