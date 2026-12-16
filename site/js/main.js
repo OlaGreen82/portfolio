@@ -155,6 +155,18 @@
     });
     inner.appendChild(cols);
 
+    if (p.video) {
+      var vsec = el("section", "modal-section");
+      var video = el("video", "modal-video");
+      video.src = p.video;
+      if (p.image) video.poster = p.image;
+      video.controls = true;
+      video.preload = "metadata";
+      video.playsInline = true;
+      vsec.appendChild(video);
+      inner.appendChild(vsec);
+    }
+
     if (p.gallery && p.gallery.length) {
       var gal = el("section", "modal-section");
       var grid = el("div", "modal-gallery");
