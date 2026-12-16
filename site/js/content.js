@@ -46,8 +46,8 @@ window.SITE_CONTENT = {
     whatsappMessage: "Hi! I saw your portfolio and would love to talk.",
     hero: {
       eyebrow: "Learning Engineer & AI Builder",
-      title: "Designing learning experiences *people actually remember*.",
-      subtitle: "I help organizations turn knowledge into learning that delivers real business impact, from needs analysis and learning strategy to e-learning, workshops and digital products.",
+      title: "Engineering learning experiences *people actually remember*.",
+      subtitle: "*I turn knowledge into learning* that fits into people's everyday work and moves them toward real professional and business results.",
       ctaPrimary: "See my work",
       ctaSecondary: "Get in touch"
     },
@@ -119,9 +119,15 @@ window.SITE_CONTENT = {
     },
     about: {
       paragraphs: [
-        "I started as an R&D engineer, taking hardware from first sketch to mass production. Today I turn complex material into impactful and measurable learning across industries as varied as high-tech, finance, medical devices, retail and education.",
-        "I always start by asking the right questions, and I listen until I understand what the learners really need. I build real partnerships with my clients, ones that last well beyond a single project.",
-        "I'm a lifelong learner, and I create my own AI-powered workflows that allow me to work faster and more efficiently."
+        "*How do I do it?* I start with the KPIs (and the people behind them), translate them into learning and training needs, and take it from there: analysis and design, all the way to building every kind of learning asset and solution.",
+        "*Who have I worked with?* Organizations across a wide range of industries, including high-tech, finance, medical devices, retail and education.",
+        "And every single time, I build a real partnership with my clients, the kind that carries on from one project to the next."
+      ],
+      moreTitle: "What else?",
+      timeline: [
+        { label: "Past", text: "I started out as an R&D engineer (my mom was thrilled), taking hardware components from the first sketch all the way to production." },
+        { label: "Present", text: "I have skills and artifacts for breakfast, turn complex knowledge into learning that makes a real, measurable difference by lunch, and build genuine, long-term partnerships by evening." },
+        { label: "Future", text: "Working with you on your next learning project." }
       ],
       cv: "Download CV"
     },
@@ -226,7 +232,7 @@ window.SITE_CONTENT = {
       timeline: [
         { label: "עבר", text: "את הדרך המקצועית שלי התחלתי כמהנדסת מו״פ (אמא הייתה מרוצה), וליוויתי יצירת רכיבי חומרה מהסקיצה הראשונה ועד לייצור." },
         { label: "הווה", text: "אוכלת סקילים וארטיפקטים לארוחת בוקר, הופכת ידע מורכב לחומרי למידה שעושים שינוי אמיתי ומדיד בצהריים, ויוצרת שותפויות אמיתיות וארוכות טווח בערב." },
-        { label: "עתיד", text: "עובדת איתכם על פרוייקט הלמידה החדש שלכם 😉" }
+        { label: "עתיד", text: "עובדת איתכם על פרוייקט הלמידה החדש שלכם" }
       ],
       cv: "להורדת קורות חיים"
     },
