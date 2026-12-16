@@ -107,7 +107,7 @@ window.SITE_CONTENT = {
         },
         {
           category: "3D", image: "img/projects/ribbon.jpg", video: "video/ribbon.mp4", title: "Ribbon - NPT-1250 | High Availability Multiservice Access Aggregation",
-          summary: "A 3D training library that walks installers through installing a complex product, step by step.",
+          summary: "A 3D training library that walks installers through the installation of a complex product, step by step.",
           details: {
             challenge: "The product's installation instructions came in a text-heavy booklet with only a few images. Installing the product takes precision at every step and connection, and the sheer amount of information in the booklet, some of it irrelevant, made things hard for installers and raised the risk of mistakes.",
             solution: "A 3D training library in two parts: a 3D model of the product that installers can rotate to examine its parts, and 3D installation videos that show what happens at each step. The product is complex, and it has to be installed step by step and with care, to save time, prevent frustration and reduce mistakes.",
