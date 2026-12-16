@@ -125,7 +125,7 @@ window.SITE_CONTENT = {
       ],
       moreTitle: "What else?",
       timeline: [
-        { label: "Past", text: "I started out as an R&D engineer (my mom was thrilled), taking hardware components from the first sketch all the way to production." },
+        { label: "Past", text: "I started out as an R&D engineer (my mom was pleased), taking hardware components from the first sketch all the way to production." },
         { label: "Present", text: "I have skills and artifacts for breakfast, turn complex knowledge into learning that makes a real, measurable difference by lunch, and build genuine, long-term partnerships by evening." },
         { label: "Future", text: "Working with you on your next learning project." }
       ],
