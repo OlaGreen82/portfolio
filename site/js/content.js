@@ -104,6 +104,16 @@ window.SITE_CONTENT = {
             result: "A series of short videos that teaches, step by step, how to maximize sales at retail points of sale."
           },
           gallery: ["01", "02", "03", "04", "05", "06", "07", "08"].map(function (n) { return "img/projects/strauss-sales/" + n + ".jpg"; })
+        },
+        {
+          category: "3D", image: "img/projects/ribbon.jpg", video: "video/ribbon.mp4", title: "Ribbon - NPT-1250 | High Availability Multiservice Access Aggregation",
+          summary: "A 3D training library that walks installers through installing a complex product, step by step.",
+          details: {
+            challenge: "The product's installation instructions came in a text-heavy booklet with only a few images. Installing the product takes precision at every step and connection, and the sheer amount of information in the booklet, some of it irrelevant, made things hard for installers and raised the risk of mistakes.",
+            solution: "A 3D training library in two parts: a 3D model of the product that installers can rotate to examine its parts, and 3D installation videos that show what happens at each step. The product is complex, and it has to be installed step by step and with care, to save time, prevent frustration and reduce mistakes.",
+            role: "Working with the subject-matter experts, cracking the challenge, and planning the visual design together with the product installation instructions.",
+            result: "A training library that gives installers clear, easy-to-follow instructions for installing the product."
+          }
         }
       ]
     },
@@ -193,6 +203,16 @@ window.SITE_CONTENT = {
             result: "סדרת סרטונים קצרים שמלמדת שלב אחר שלב איך למקסם את המכירה בנקודות הקמעונאיות."
           },
           gallery: ["01", "02", "03", "04", "05", "06", "07", "08"].map(function (n) { return "img/projects/strauss-sales/" + n + ".jpg"; })
+        },
+        {
+          category: "תלת-ממד", image: "img/projects/ribbon.jpg", video: "video/ribbon.mp4", title: "Ribbon - NPT-1250 | High Availability Multiservice Access Aggregation",
+          summary: "ספריית הדרכה בתלת-ממד שמלווה את המתקינים צעד אחר צעד בהתקנת מוצר מורכב.",
+          details: {
+            challenge: "הוראות ההתקנה של המוצר הוצגו בחוברת מבוססת טקסט, עם מעט תמונות. התקנה של המוצר דורשת דיוק בשלבים ובחיבורים, ועומס המידע בחוברת, שחלקו לא רלוונטי, מקשה על המתקינים ומגדיל את הסיכוי לטעויות.",
+            solution: "ספריית הדרכה בתלת-ממד, בשני חלקים: דגם תלת-ממדי של המוצר, שאפשר לסובב ולבחון את חלקיו, וסרטוני התקנה בתלת-ממד שמראים מה קורה בכל שלב. המוצר מורכב, וחשוב להתקין אותו צעד אחר צעד ובתשומת לב, כדי לחסוך זמן, למנוע תסכול ולהפחית טעויות.",
+            role: "עבודה מול מומחי התוכן, פיצוח האתגר, תכנון החלק הגרפי עם ההוראות להתקנת המוצר.",
+            result: "ספריית הדרכה שמספקת למתקינים הוראות קלות וברורות להתקנת המוצר."
+          }
         }
       ]
     },
